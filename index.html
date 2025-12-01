@@ -1,0 +1,1413 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <meta name="description" content="پلتفرم سلاطین شور - مرجع مداحی‌های جدید حسین زین‌العابدینی و مداحان دیگر. آپلود و مشاهده مداحی‌ها.">
+  <meta name="keywords" content="حسین زین‌العابدینی, سلاطین شور, مداحی, مداح, آپلود مداحی, صوتی, مذهبی, هیئت, ورود دمو">
+  <meta name="author" content="AI Assistant">
+  <meta name="theme-color" content="#0d1b3b">
+  <link rel="icon" type="image/x-icon" href="https://via.placeholder.com/32/c9a14d/000000?text=S"> <!-- Generic placeholder icon -->
+  <title>سلاطین شور - مخصوص حسین زین‌العابدینی</title>
+
+  <!-- Preload Custom Font (assuming 'Delbar3' is available or a similar custom font) -->
+  <!-- <link rel="preload" href="fonts/Delbar3.woff2" as="font" type="font/woff2" crossorigin="anonymous"> -->
+  
+  <!-- External Font Imports (Vazir & IranSans for general text) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/iran-sans@1.1.0/dist/font-face.css">
+  
+  <!-- Font Awesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <style>
+    /* -------------------------------------------------------------------------- */
+    /*                                 CSS Reset                                  */
+    /* -------------------------------------------------------------------------- */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    html {
+      line-height: 1.15;
+      -webkit-text-size-adjust: 100%;
+      scroll-behavior: smooth;
+    }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin: 0;
+      font-weight: normal;
+    }
+    p {
+      margin: 0;
+    }
+    a {
+      background-color: transparent;
+      text-decoration: none;
+      color: inherit;
+    }
+    img {
+      border-style: none;
+      max-width: 100%;
+      height: auto;
+      vertical-align: middle;
+    }
+    button, input, optgroup, select, textarea {
+      font-family: inherit;
+      font-size: 100%;
+      line-height: 1.15;
+      margin: 0;
+    }
+    button, input {
+      overflow: visible;
+    }
+    button, select {
+      text-transform: none;
+    }
+    button, [type="button"], [type="reset"], [type="submit"] {
+      -webkit-appearance: button;
+    }
+    button::-moz-focus-inner, [type="button"]::-moz-focus-inner, [type="reset"]::-moz-focus-inner, [type="submit"]::-moz-focus-inner {
+      border-style: none;
+      padding: 0;
+    }
+    button:-moz-focusring, [type="button"]:-moz-focusring, [type="reset"]:-moz-focusring, [type="submit"]:-moz-focusring {
+      outline: 1px dotted ButtonText;
+    }
+    textarea {
+      overflow: auto;
+    }
+    [hidden] {
+      display: none;
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                               CSS Variables                                */
+    /* -------------------------------------------------------------------------- */
+    :root {
+      --color-primary-blue: #0066ff;
+      --color-secondary-blue: #00aaff;
+      --color-primary-green: #00cc88;
+      --color-secondary-green: #00ffaa;
+      --color-white: #ffffff;
+      --color-dark-bg: #0d1b3b; /* Main background for content */
+      --color-dark-bg-light: #1a2a4a; /* Card background */
+      --color-header-bg: rgba(13, 27, 59, 0.95); /* Semi-transparent header */
+      --color-accent: #f4c266; /* Golden hue for accents */
+      --color-text-primary: #e0e7ff;
+      --color-text-secondary: #a7b7d8;
+      --color-error: #ef4444;
+      --color-success: #22c55e;
+      --color-mobile-banner: rgba(255, 10, 10, 0.8); /* Red for mobile banner */
+
+      --font-header: 'Delbar3', 'Vazir', 'IranSans', sans-serif; /* Custom font for titles */
+      --font-body: 'Vazir', 'IranSans', sans-serif; /* Default font for body text */
+
+      --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+      --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.06);
+      --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1), 0 4px 6px rgba(0, 0, 0, 0.05);
+      --shadow-xl: 0 20px 25px rgba(0, 0, 0, 0.1), 0 8px 10px rgba(0, 0, 0, 0.04);
+      --shadow-2xl: 0 25px 50px rgba(0, 0, 0, 0.25);
+
+      --border-radius-sm: 0.25rem;
+      --border-radius-md: 0.5rem;
+      --border-radius-lg: 0.75rem;
+      --border-radius-xl: 1rem;
+      --border-radius-2xl: 1.5rem;
+      --border-radius-full: 9999px;
+
+      --transition-duration: 0.3s;
+      --transition-easing: ease-in-out;
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                  Animations                                */
+    /* -------------------------------------------------------------------------- */
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.03); opacity: 0.9; }
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                 Base Layout                                */
+    /* -------------------------------------------------------------------------- */
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      background: linear-gradient(
+        -45deg,
+        var(--color-primary-blue) 0%,
+        var(--color-secondary-blue) 25%,
+        var(--color-white) 50%,
+        var(--color-secondary-green) 75%,
+        var(--color-primary-green) 100%
+      );
+      background-size: 400% 400%;
+      animation: gradientShift 20s ease infinite;
+      color: var(--color-text-primary);
+      direction: rtl;
+      overflow-x: hidden;
+      position: relative;
+      padding-bottom: 50px; /* Space for fixed mobile banner */
+    }
+
+    /* Background decorative spheres */
+    .bg-sphere {
+      position: absolute;
+      border-radius: var(--border-radius-full);
+      filter: blur(80px);
+      opacity: 0.3;
+      z-index: -1;
+      animation: float 15s ease-in-out infinite alternate;
+    }
+    .bg-sphere-1 {
+      width: 300px; height: 300px; top: 10%; right: 15%; background-color: var(--color-primary-blue); animation-delay: 0s;
+    }
+    .bg-sphere-2 {
+      width: 200px; height: 200px; bottom: 5%; left: 10%; background-color: var(--color-primary-green); animation-delay: -5s;
+    }
+    .bg-sphere-3 {
+      width: 400px; height: 400px; top: -10%; left: -10%; background-color: var(--color-white); opacity: 0.2; animation-delay: -10s;
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                  Header                                    */
+    /* -------------------------------------------------------------------------- */
+    header {
+      width: 100%;
+      background: var(--color-header-bg);
+      backdrop-filter: blur(10px);
+      padding: 1rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: var(--shadow-lg);
+      border-bottom: 2px solid rgba(244, 194, 102, 0.3);
+    }
+
+    .header-top, .header-bottom {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header-top {
+      padding-bottom: 0.5rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      margin-bottom: 0.5rem;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .logo-img {
+      width: 50px;
+      height: 50px;
+      border-radius: var(--border-radius-md);
+      object-fit: cover;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .logo-text {
+      font-family: var(--font-header);
+      font-size: 1.8rem;
+      color: var(--color-accent);
+      text-shadow: 0 1px 3px rgba(0,0,0,0.4);
+    }
+
+    .header-icons {
+      display: flex;
+      gap: 1rem;
+    }
+
+    .header-icons a {
+      color: var(--color-text-secondary);
+      font-size: 1.2rem;
+      transition: color var(--transition-duration) var(--transition-easing);
+    }
+
+    .header-icons a:hover {
+      color: var(--color-accent);
+    }
+
+    .header-bottom nav ul {
+      list-style: none;
+      display: flex;
+      gap: 2rem;
+    }
+
+    .header-bottom nav ul li a {
+      color: var(--color-text-primary);
+      font-weight: 500;
+      padding: 0.5rem 0;
+      position: relative;
+      transition: color var(--transition-duration) var(--transition-easing);
+    }
+
+    .header-bottom nav ul li a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 0;
+      height: 2px;
+      background-color: var(--color-accent);
+      transition: width var(--transition-duration) var(--transition-easing);
+    }
+
+    .header-bottom nav ul li a:hover::after,
+    .header-bottom nav ul li a.active::after {
+      width: 100%;
+      left: 0;
+    }
+
+    .header-bottom nav ul li a:hover,
+    .header-bottom nav ul li a.active {
+      color: var(--color-accent);
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                               Main Content                                 */
+    /* -------------------------------------------------------------------------- */
+    main {
+      width: 100%;
+      max-width: 1200px;
+      padding: 2rem 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+      z-index: 1; /* Ensure main content is above background elements */
+    }
+
+    section {
+      background: var(--color-dark-bg);
+      border-radius: var(--border-radius-2xl);
+      padding: 2.5rem;
+      box-shadow: var(--shadow-xl);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      animation: fadeIn 0.5s var(--transition-easing) forwards;
+    }
+
+    section h2 {
+      font-family: var(--font-header);
+      font-size: 2rem;
+      color: var(--color-accent);
+      text-align: center;
+      margin-bottom: 2rem;
+      text-shadow: 0 1px 5px rgba(0,0,0,0.5);
+    }
+
+    /* Upload Eulogy Section */
+    #upload-eulogy-section {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        padding-bottom: 2rem;
+    }
+
+    #upload-eulogy-section h3 {
+        font-family: var(--font-header);
+        color: var(--color-accent);
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    /* Posts Display Section */
+    .posts-display-area {
+      max-height: 600px; /* Limit height for scrollability */
+      overflow-y: auto;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      background: var(--color-dark-bg-light); /* Slightly lighter background for posts list */
+      border-radius: var(--border-radius-xl);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .post-card-dynamic {
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: var(--border-radius-lg);
+        padding: 1.5rem;
+        border-left: 4px solid var(--color-primary-green);
+        box-shadow: var(--shadow-sm);
+        transition: all var(--transition-duration) var(--transition-easing);
+    }
+
+    .post-card-dynamic:hover {
+        background: rgba(255, 255, 255, 0.08);
+        border-left-color: var(--color-accent);
+    }
+
+    .post-header-info-dynamic {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 1rem;
+        font-size: 0.9rem;
+        color: var(--color-text-secondary);
+    }
+
+    .post-author-name-dynamic {
+        font-weight: bold;
+        color: var(--color-accent);
+    }
+
+    .post-eulogy-name-dynamic {
+        font-family: var(--font-body); /* Using body font for dynamic eulogy name */
+        font-size: 1.2rem;
+        color: var(--color-text-primary);
+        margin-bottom: 0.8rem;
+        font-weight: 600;
+        display: flex; /* Allow icon next to text */
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .post-eulogy-name-dynamic .play-icon {
+        color: var(--color-primary-green);
+        font-size: 1rem;
+    }
+
+    .post-text-content-dynamic {
+        line-height: 1.6;
+        color: var(--color-text-secondary);
+        margin-bottom: 1rem;
+    }
+
+    .post-audio-player-dynamic audio {
+        width: 100%;
+        margin-top: 1rem;
+        border-radius: var(--border-radius-md);
+        background: rgba(255,255,255,0.1);
+    }
+
+    .empty-posts-message {
+        text-align: center;
+        color: var(--color-text-secondary);
+        font-size: 1.1rem;
+        padding: 2rem;
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                 Form Styles                                */
+    /* -------------------------------------------------------------------------- */
+    .form-group {
+      margin-bottom: 1.5rem;
+      position: relative;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.9rem;
+      margin-bottom: 0.6rem;
+      color: var(--color-text-secondary);
+      font-weight: 500;
+      padding-right: 0.2rem;
+    }
+
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="url"],
+    .form-group textarea {
+      width: 100%;
+      padding: 1rem 1.2rem;
+      border-radius: var(--border-radius-md);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      background: rgba(10, 16, 30, 0.8);
+      color: var(--color-text-primary);
+      font-size: 1rem;
+      transition: border-color var(--transition-duration) var(--transition-easing), box-shadow var(--transition-duration) var(--transition-easing);
+    }
+
+    .form-group input[type="file"] {
+        width: 100%;
+        padding: 0.8rem 1.2rem;
+        border-radius: var(--border-radius-md);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: rgba(10, 16, 30, 0.8);
+        color: var(--color-text-primary);
+        font-size: 1rem;
+        cursor: pointer;
+        transition: border-color var(--transition-duration) var(--transition-easing), box-shadow var(--transition-duration) var(--transition-easing);
+    }
+
+    .form-group input[type="file"]::file-selector-button {
+        background: var(--color-accent);
+        color: var(--color-dark-bg);
+        border: none;
+        padding: 0.7rem 1.2rem;
+        border-radius: var(--border-radius-sm);
+        margin-left: 1rem;
+        cursor: pointer;
+        transition: background-color 0.2s ease, transform 0.1s ease-out;
+    }
+
+    .form-group input[type="file"]::file-selector-button:hover {
+        background-color: #ffd700;
+        transform: scale(1.02);
+    }
+
+    .form-group input:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--color-accent);
+      box-shadow: 0 0 0 3px rgba(244, 194, 102, 0.3);
+      background: var(--color-dark-bg-light);
+    }
+
+    .form-group input:not(:placeholder-shown):invalid, .form-group textarea:not(:placeholder-shown):invalid {
+      border-color: var(--color-error);
+      box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2);
+    }
+
+    .form-group input:not(:placeholder-shown):valid, .form-group textarea:not(:placeholder-shown):valid {
+      border-color: var(--color-success);
+    }
+
+    .form-group .error-message {
+      color: var(--color-error);
+      font-size: 0.8rem;
+      margin-top: 0.5rem;
+      height: 1.2rem;
+      display: block;
+      opacity: 0;
+      transform: translateY(-5px);
+      transition: opacity 0.2s ease-out, transform 0.2s ease-out;
+    }
+
+    .form-group input:not(:placeholder-shown):invalid + .error-message,
+    .form-group textarea:not(:placeholder-shown):invalid + .error-message,
+    .form-group input[type="file"]:invalid + .error-message { /* Added for file input */
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                 Button Styles                              */
+    /* -------------------------------------------------------------------------- */
+    .btn-submit {
+      width: 100%;
+      padding: 1.1rem;
+      border-radius: var(--border-radius-lg);
+      border: none;
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--color-dark-bg);
+      background: linear-gradient(90deg, var(--color-accent), #ffd700);
+      cursor: pointer;
+      transition: all var(--transition-duration) var(--transition-easing);
+      box-shadow: var(--shadow-md);
+      margin-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+    }
+
+    .btn-submit:hover {
+      transform: translateY(-3px) scale(1.01);
+      box-shadow: var(--shadow-lg);
+      opacity: 0.95;
+    }
+
+    .btn-submit:active {
+      transform: translateY(0) scale(0.99);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-submit:disabled {
+      background: #555;
+      cursor: not-allowed;
+      opacity: 0.7;
+      transform: none;
+      box-shadow: none;
+    }
+
+    /* -------------------------------------------------------------------------- */
+    /*                                 Modal Styles                               */
+    /* -------------------------------------------------------------------------- */
+    .modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(5px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 2000;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity var(--transition-duration) var(--transition-easing), visibility var(--transition-duration) var(--transition-easing);
+    }
+
+    .modal-overlay.active {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .modal-content-wrapper {
+      width: min(450px, 95%);
+      background: var(--color-dark-bg);
+      border-radius: var(--border-radius-2xl);
+      padding: 2.5rem;
+      position: relative;
+      box-shadow: var(--shadow-2xl);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      animation: fadeIn 0.5s var(--transition-easing) forwards;
+    }
+
+    .modal-content-wrapper::before {
+      content: '';
+      position: absolute;
+      inset: 1rem;
+      border-radius: var(--border-radius-xl);
+      border: 1px solid rgba(255, 255, 255, 0.04);
+      pointer-events: none;
+    }
+
+    .modal-content-wrapper .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+      gap: 1rem;
+    }
+
+    .modal-content-wrapper .modal-header h2 {
+      font-family: var(--font-header);
+      color: var(--color-accent);
+      margin: 0;
+      font-size: 1.8rem;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      flex-grow: 1;
+      text-align: center;
+    }
+
+    .modal-content-wrapper .modal-header .close-btn {
+      background: none;
+      border: none;
+      color: var(--color-text-secondary);
+      font-size: 1.6rem;
+      cursor: pointer;
+      padding: 0.2rem;
+      transition: color var(--transition-duration) var(--transition-easing), transform 0.1s ease-out;
+      position: absolute;
+      top: 1.5rem;
+      left: 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 35px;
+      height: 35px;
+      border-radius: var(--border-radius-full);
+      background-color: rgba(255, 255, 255, 0.05);
+    }
+
+    .modal-content-wrapper .modal-header .close-btn:hover {
+      color: var(--color-error);
+      transform: scale(1.1);
+    }
+
+    .modal-content-wrapper .modal-header .close-btn:active {
+      transform: scale(0.95);
+    }
+
+
+    /* -------------------------------------------------------------------------- */
+    /*                             Mobile Orientation Banner                      */
+    /* -------------------------------------------------------------------------- */
+    .mobile-orientation-banner {
+      background-color: var(--color-mobile-banner);
+      color: var(--color-white);
+      text-align: center;
+      padding: 10px 0;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1500;
+      display: none; /* Hidden by default */
+      font-size: 0.9rem;
+      box-shadow: 0 -2px 10px rgba(0,0,0,0.4);
+    }
+
+    /* Show banner only on small screens in portrait mode */
+    @media (max-width: 768px) and (orientation: portrait) {
+      .mobile-orientation-banner {
+        display: block;
+      }
+    }
+
+
+    /* -------------------------------------------------------------------------- */
+    /*                           Responsive Adjustments                           */
+    /* -------------------------------------------------------------------------- */
+    @media (max-width: 768px) {
+      body {
+        padding-bottom: 60px; /* More space for banner on smaller screens */
+      }
+      header {
+        padding: 0.8rem 0;
+      }
+      .header-top, .header-bottom {
+        padding: 0 1rem;
+      }
+      .logo-img {
+        width: 40px;
+        height: 40px;
+      }
+      .logo-text {
+        font-size: 1.5rem;
+      }
+      .header-icons a {
+        font-size: 1rem;
+      }
+      .header-bottom nav ul {
+        gap: 1rem;
+      }
+      .header-bottom nav ul li a {
+        font-size: 0.9rem;
+      }
+      main {
+        padding: 1.5rem 1rem;
+        gap: 2rem;
+      }
+      section {
+        padding: 1.5rem;
+      }
+      section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 1.5rem;
+      }
+      .modal-content-wrapper {
+        padding: 1.5rem;
+      }
+      .modal-content-wrapper .modal-header h2 {
+        font-size: 1.5rem;
+      }
+      .modal-content-wrapper .modal-header .close-btn {
+        top: 1rem;
+        left: 1rem;
+        font-size: 1.4rem;
+        width: 30px;
+        height: 30px;
+      }
+      .form-group input, .form-group textarea {
+        padding: 0.8rem 1rem;
+        font-size: 0.9rem;
+      }
+      .form-group input[type="file"]::file-selector-button {
+          padding: 0.6rem 1rem;
+      }
+      .btn-submit {
+        padding: 1rem;
+        font-size: 1rem;
+        margin-top: 1.5rem;
+      }
+      .bg-sphere-1, .bg-sphere-2, .bg-sphere-3 {
+        width: 150px;
+        height: 150px;
+        filter: blur(50px);
+      }
+      .posts-display-area {
+          padding: 1rem;
+      }
+      .post-card-dynamic {
+          padding: 1rem;
+      }
+      .post-eulogy-name-dynamic {
+          font-size: 1.1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .header-top {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+      .header-bottom {
+        justify-content: center;
+      }
+      .header-bottom nav ul {
+        gap: 0.8rem;
+      }
+      .header-bottom nav ul li a {
+        font-size: 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Background Decorative Spheres -->
+  <div class="bg-sphere bg-sphere-1"></div>
+  <div class="bg-sphere bg-sphere-2"></div>
+  <div class="bg-sphere bg-sphere-3"></div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-top">
+      <div class="logo-container">
+        <img src="https://via.placeholder.com/50/c9a14d/000000?text=S" alt="Salarin Shour Logo" class="logo-img">
+        <h1 class="logo-text">سلاطین شور</h1>
+      </div>
+      <div class="header-icons">
+        <a href="#" aria-label="حساب کاربری"><i class="fa-solid fa-user"></i></a>
+        <a href="#" aria-label="پیام‌ها"><i class="fa-solid fa-envelope"></i></a>
+        <a href="#" aria-label="جستجو"><i class="fa-solid fa-magnifying-glass"></i></a>
+      </div>
+    </div>
+    <div class="header-bottom">
+      <nav aria-label="منوی اصلی">
+        <ul>
+          <li><a href="#upload-eulogy-section" class="nav-link active">آپلود مداحی</a></li>
+          <li><a href="#dynamic-posts-section" class="nav-link">مداحی‌های آپلود شده</a></li>
+          <li><a href="#" id="login-nav-button" class="nav-link">ورود</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Upload Eulogy Section -->
+    <section id="upload-eulogy-section" class="hidden">
+      <h3>آپلود مداحی جدید</h3>
+      <form id="eulogy-upload-form" novalidate autocomplete="off">
+          <div class="form-group">
+              <label for="eulogy-name">نام مداحی</label>
+              <input 
+                id="eulogy-name" 
+                type="text" 
+                placeholder="نام مداحی را وارد کنید" 
+                required 
+                minlength="3" 
+                aria-describedby="eulogy-name-error"
+              />
+              <span id="eulogy-name-error" class="error-message" aria-live="polite"></span>
+          </div>
+          
+          <div class="form-group">
+              <label for="eulogy-audio-file">فایل صوتی مداحی</label>
+              <input 
+                id="eulogy-audio-file" 
+                type="file" 
+                accept="audio/*" 
+                required 
+                aria-describedby="eulogy-audio-error"
+              />
+              <span id="eulogy-audio-error" class="error-message" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+              <label for="eulogy-description">توضیحات (اختیاری)</label>
+              <textarea 
+                id="eulogy-description" 
+                placeholder="توضیحات مربوط به مداحی" 
+                rows="4"
+              ></textarea>
+          </div>
+          
+          <button type="submit" class="btn-submit">
+              <i class="fas fa-upload"></i>
+              آپلود مداحی
+          </button>
+      </form>
+    </section>
+
+    <!-- Dynamic Posts Display Section -->
+    <section id="dynamic-posts-section">
+        <h2>مداحی‌های آپلود شده</h2>
+        <div id="posts-display-area" class="posts-display-area">
+            <p class="empty-posts-message">هیچ مداحی برای نمایش وجود ندارد. اولین مداحی را آپلود کنید!</p>
+        </div>
+    </section>
+
+  </main>
+
+  <!-- Login Modal Overlay -->
+  <div id="login-modal-overlay" class="modal-overlay">
+    <div class="modal-content-wrapper">
+      <div class="modal-header">
+        <h2>ورود (پیش‌نمایش — Demo)</h2>
+        <button class="close-btn" aria-label="بستن فرم ورود">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      
+      <form id="demo-login-form" novalidate autocomplete="off">
+        <div class="form-group">
+          <label for="demo-name">نام</label>
+          <input 
+            id="demo-name" 
+            type="text" 
+            placeholder="نام خود را وارد کنید" 
+            required 
+            minlength="2" 
+            aria-describedby="name-error"
+          />
+          <span id="name-error" class="error-message" aria-live="polite"></span>
+        </div>
+        
+        <div class="form-group">
+          <label for="demo-email">ایمیل</label>
+          <input 
+            id="demo-email" 
+            type="email" 
+            placeholder="مثلاً demo@example.com" 
+            required 
+            aria-describedby="email-error"
+          />
+          <span id="email-error" class="error-message" aria-live="polite"></span>
+        </div>
+        
+        <div class="form-group">
+          <label for="demo-avatar">آدرس تصویر آواتار (اختیاری)</label>
+          <input 
+            id="demo-avatar" 
+            type="url" 
+            placeholder="https://example.com/avatar.jpg" 
+            aria-describedby="avatar-error"
+          />
+          <span id="avatar-error" class="error-message" aria-live="polite"></span>
+        </div>
+        
+        <button type="submit" class="btn-submit">
+          <i class="fas fa-sign-in-alt"></i>
+          ورود دموی کلاینت‌ساید
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Mobile Orientation Warning Banner -->
+  <div class="mobile-orientation-banner">
+    <p>اگر صفحه ما را از موبایل دنبال می‌کنید، برای تجربه بهتر صفحه را به صورت افقی بچرخانید.</p>
+  </div>
+
+  <!-- JavaScript for client-side logic -->
+  <script>
+    // -------------------------------------------------------------------------- //
+    //                                DOM Elements                                //
+    // -------------------------------------------------------------------------- //
+    const loginModalOverlay = document.getElementById("login-modal-overlay");
+    const loginNavButton = document.getElementById("login-nav-button");
+    const demoLoginForm = document.getElementById("demo-login-form");
+    const demoNameInput = document.getElementById("demo-name");
+    const demoEmailInput = document.getElementById("demo-email");
+    const demoAvatarInput = document.getElementById("demo-avatar");
+    const closeLoginModalButton = loginModalOverlay.querySelector(".close-btn");
+
+    // Login Form Error message spans
+    const nameError = document.getElementById("name-error");
+    const emailError = document.getElementById("email-error");
+    const avatarError = document.getElementById("avatar-error");
+
+    // Eulogy Upload Section Elements
+    const uploadEulogySection = document.getElementById("upload-eulogy-section");
+    const eulogyUploadForm = document.getElementById("eulogy-upload-form");
+    const eulogyNameInput = document.getElementById("eulogy-name");
+    const eulogyAudioFileInput = document.getElementById("eulogy-audio-file");
+    const eulogyDescriptionTextarea = document.getElementById("eulogy-description");
+
+    // Eulogy Upload Form Error message spans
+    const eulogyNameError = document.getElementById("eulogy-name-error");
+    const eulogyAudioError = document.getElementById("eulogy-audio-error");
+
+    // Posts Display Area
+    const postsDisplayArea = document.getElementById("posts-display-area");
+
+    // Navigation Links
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    // Local Storage Keys
+    const DEMO_USER_KEY = "clientSideDemoUser_hhaeri";
+    const EULOGY_POSTS_KEY = "eulogyPosts_hhaeri";
+
+    let currentUser = null; // To store the logged-in demo user
+
+    // -------------------------------------------------------------------------- //
+    //                               Helper Functions                             //
+    // -------------------------------------------------------------------------- //
+
+    /**
+     * Validates an email address format.
+     * @param {string} email - The email string to validate.
+     * @returns {boolean} - True if the email is valid, false otherwise.
+     */
+    function isValidEmail(email) {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return emailRegex.test(email);
+    }
+
+    /**
+     * Validates a URL format. Allows empty string as valid.
+     * @param {string} url - The URL string to validate.
+     * @returns {boolean} - True if the URL is valid or empty, false otherwise.
+     */
+    function isValidURL(url) {
+      if (!url) return true; // Allow empty URL
+      try {
+        new URL(url);
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    /**
+     * Displays an error message for a given input.
+     * @param {HTMLElement} inputElement - The input field.
+     * @param {HTMLElement} errorElement - The span element to display the error.
+     * @param {string} message - The error message to display.
+     */
+    function displayError(inputElement, errorElement, message) {
+      errorElement.textContent = message;
+      inputElement.setAttribute('aria-invalid', 'true');
+      inputElement.classList.add('invalid'); // Add class for styling
+    }
+
+    /**
+     * Clears the error message for a given input.
+     * @param {HTMLElement} inputElement - The input field.
+     * @param {HTMLElement} errorElement - The span element displaying the error.
+     */
+    function clearError(inputElement, errorElement) {
+      errorElement.textContent = '';
+      inputElement.setAttribute('aria-invalid', 'false');
+      inputElement.classList.remove('invalid'); // Remove class for styling
+    }
+
+    /**
+     * Performs client-side validation for all login form fields.
+     * @returns {boolean} - True if all fields are valid, false otherwise.
+     */
+    function validateLoginForm() {
+      let formIsValid = true;
+
+      // Validate Name
+      if (demoNameInput.value.trim().length < 2) {
+        displayError(demoNameInput, nameError, 'نام حداقل باید ۲ کاراکتر باشد.');
+        formIsValid = false;
+      } else {
+        clearError(demoNameInput, nameError);
+      }
+
+      // Validate Email
+      if (!isValidEmail(demoEmailInput.value.trim())) {
+        displayError(demoEmailInput, emailError, 'ایمیل معتبر وارد کنید.');
+        formIsValid = false;
+      } else {
+        clearError(demoEmailInput, emailError);
+      }
+
+      // Validate Avatar URL (if provided)
+      if (!isValidURL(demoAvatarInput.value.trim())) {
+        displayError(demoAvatarInput, avatarError, 'آدرس تصویر معتبر نیست.');
+        formIsValid = false;
+      } else {
+        clearError(demoAvatarInput, avatarError);
+      }
+
+      return formIsValid;
+    }
+
+    /**
+     * Saves the demo user data to local storage.
+     * @param {object} userData - The user data object to save.
+     */
+    function saveDemoUser(userData) {
+      try {
+        localStorage.setItem(DEMO_USER_KEY, JSON.stringify(userData));
+        currentUser = userData; // Update current user
+      } catch (error) {
+        console.error('Error saving demo user to local storage:', error);
+        alert('خطا در ذخیره اطلاعات کاربر دمو. لطفاً دوباره امتحان کنید.');
+      }
+    }
+
+    /**
+     * Loads the demo user data from local storage.
+     * @returns {object|null} - The user data object or null if not found/invalid.
+     */
+    function loadDemoUser() {
+      try {
+        const storedData = localStorage.getItem(DEMO_USER_KEY);
+        if (storedData) {
+          const userData = JSON.parse(storedData);
+          currentUser = userData; // Set current user on load
+          return userData;
+        }
+      } catch (error) {
+        console.error('Error loading demo user from local storage:', error);
+        localStorage.removeItem(DEMO_USER_KEY); // Clear corrupted data
+      }
+      return null;
+    }
+
+    /**
+     * Simulates a client-side login.
+     * @param {string} name - User's name.
+     * @param {string} email - User's email.
+     * @param {string} avatarUrl - User's avatar URL.
+     */
+    function performClientSideLogin(name, email, avatarUrl) {
+      const defaultAvatar = "https://cdn-icons-png.flaticon.com/512/149/149071.png"; // Generic user icon
+      const userPayload = {
+        uid: `demo-${Date.now()}`, // Unique ID for demo user
+        name: name,
+        email: email,
+        photoURL: avatarUrl || defaultAvatar,
+        loggedInAt: new Date().toISOString(),
+      };
+      saveDemoUser(userPayload);
+      alert(`ورود موفقیت‌آمیز! خوش آمدید، ${name}.`);
+      updateAppUIForLogin();
+    }
+
+    /**
+     * Updates the UI state after a user logs in.
+     */
+    function updateAppUIForLogin() {
+        loginModalOverlay.classList.remove('active'); // Hide the login modal
+        uploadEulogySection.classList.remove('hidden'); // Show the upload section
+        loginNavButton.textContent = 'خروج'; // Change Login button to Logout
+        loginNavButton.removeEventListener('click', showLoginModal);
+        loginNavButton.addEventListener('click', handleLogout);
+        document.body.style.overflow = 'auto'; // Restore scroll
+        renderEulogyPosts(); // Render existing posts
+    }
+
+    /**
+     * Updates the UI state after a user logs out.
+     */
+    function updateAppUIForLogout() {
+        loginModalOverlay.classList.add('active'); // Show the login modal
+        uploadEulogySection.classList.add('hidden'); // Hide the upload section
+        loginNavButton.textContent = 'ورود'; // Change Logout button to Login
+        loginNavButton.removeEventListener('click', handleLogout);
+        loginNavButton.addEventListener('click', showLoginModal);
+        document.body.style.overflow = 'hidden'; // Prevent body scroll
+        postsDisplayArea.innerHTML = '<p class="empty-posts-message">برای مشاهده و آپلود مداحی‌ها، لطفاً وارد شوید.</p>';
+        currentUser = null;
+        localStorage.removeItem(DEMO_USER_KEY); // Clear user data
+    }
+
+    /**
+     * Handles the logout process.
+     */
+    function handleLogout(event) {
+        event.preventDefault();
+        if (confirm('آیا مطمئن هستید که می‌خواهید خارج شوید؟')) {
+            updateAppUIForLogout();
+            alert('شما با موفقیت خارج شدید.');
+        }
+    }
+
+    /**
+     * Shows the login modal.
+     */
+    function showLoginModal(event) {
+        event.preventDefault();
+        loginModalOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden'; // Prevent body scroll
+        demoLoginForm.reset(); // Clear form fields
+        // Clear any previous errors
+        clearError(demoNameInput, nameError);
+        clearError(demoEmailInput, emailError);
+        clearError(demoAvatarInput, avatarError);
+        demoNameInput.focus(); // Focus on the first input
+    }
+
+    // -------------------------------------------------------------------------- //
+    //                             Eulogy Post Functions                          //
+    // -------------------------------------------------------------------------- //
+
+    /**
+     * Loads eulogy posts from local storage.
+     * @returns {Array<object>} - An array of eulogy post objects.
+     */
+    function loadEulogyPosts() {
+        try {
+            const storedPosts = localStorage.getItem(EULOGY_POSTS_KEY);
+            return storedPosts ? JSON.parse(storedPosts) : [];
+        } catch (error) {
+            console.error('Error loading eulogy posts:', error);
+            return [];
+        }
+    }
+
+    /**
+     * Saves eulogy posts to local storage.
+     * @param {Array<object>} posts - The array of eulogy post objects to save.
+     */
+    function saveEulogyPosts(posts) {
+        try {
+            localStorage.setItem(EULOGY_POSTS_KEY, JSON.stringify(posts));
+        } catch (error) {
+            console.error('Error saving eulogy posts:', error);
+        }
+    }
+
+    /**
+     * Renders all eulogy posts to the display area.
+     */
+    function renderEulogyPosts() {
+        const posts = loadEulogyPosts();
+        postsDisplayArea.innerHTML = ''; // Clear existing posts
+
+        if (posts.length === 0) {
+            postsDisplayArea.innerHTML = '<p class="empty-posts-message">هیچ مداحی برای نمایش وجود ندارد. اولین مداحی را آپلود کنید!</p>';
+            return;
+        }
+
+        posts.forEach(post => {
+            const postElement = document.createElement('div');
+            postElement.classList.add('post-card-dynamic');
+            const playIconHtml = post.audioUrl ? '<i class="fas fa-play-circle play-icon"></i>' : '';
+
+            postElement.innerHTML = `
+                <div class="post-header-info-dynamic">
+                    <span>${new Date(post.timestamp).toLocaleString('fa-IR')}</span>
+                    <span class="post-author-name-dynamic">${post.authorName}</span>
+                </div>
+                <h4 class="post-eulogy-name-dynamic">${playIconHtml} ${post.eulogyName}</h4>
+                ${post.description ? `<p class="post-text-content-dynamic">${post.description}</p>` : ''}
+                ${post.audioUrl ? `<div class="post-audio-player-dynamic"><audio controls src="${post.audioUrl}"></audio></div>` : ''}
+            `;
+            postsDisplayArea.prepend(postElement); // Add new posts to the top
+        });
+    }
+
+    /**
+     * Validates the eulogy upload form.
+     * @returns {boolean} - True if the form is valid, false otherwise.
+     */
+    function validateEulogyUploadForm() {
+        let formIsValid = true;
+
+        // Validate Eulogy Name
+        if (eulogyNameInput.value.trim().length < 3) {
+            displayError(eulogyNameInput, eulogyNameError, 'نام مداحی حداقل باید ۳ کاراکتر باشد.');
+            formIsValid = false;
+        } else {
+            clearError(eulogyNameInput, eulogyNameError);
+        }
+
+        // Validate Audio File
+        if (!eulogyAudioFileInput.files.length) {
+            displayError(eulogyAudioFileInput, eulogyAudioError, 'لطفاً یک فایل صوتی انتخاب کنید.');
+            formIsValid = false;
+        } else {
+            clearError(eulogyAudioFileInput, eulogyAudioError);
+        }
+
+        return formIsValid;
+    }
+
+    // -------------------------------------------------------------------------- //
+    //                               Event Listeners                              //
+    // -------------------------------------------------------------------------- //
+
+    // Login form submission handler
+    demoLoginForm.addEventListener("submit", function(event) {
+      event.preventDefault(); // Prevent default form submission
+
+      if (validateLoginForm()) {
+        const name = demoNameInput.value.trim();
+        const email = demoEmailInput.value.trim();
+        const avatar = demoAvatarInput.value.trim();
+        performClientSideLogin(name, email, avatar);
+      } else {
+        console.warn("Login form validation failed.");
+      }
+    });
+
+    // Login input event listeners for real-time validation feedback
+    demoNameInput.addEventListener('input', () => {
+      if (demoNameInput.value.trim().length < 2) {
+        displayError(demoNameInput, nameError, 'نام حداقل باید ۲ کاراکتر باشد.');
+      } else {
+        clearError(demoNameInput, nameError);
+      }
+    });
+
+    demoEmailInput.addEventListener('input', () => {
+      if (!isValidEmail(demoEmailInput.value.trim())) {
+        displayError(demoEmailInput, emailError, 'ایمیل معتبر وارد کنید.');
+      } else {
+        clearError(demoEmailInput, emailError);
+      }
+    });
+
+    demoAvatarInput.addEventListener('input', () => {
+      if (!isValidURL(demoAvatarInput.value.trim())) {
+        displayError(demoAvatarInput, avatarError, 'آدرس تصویر معتبر نیست.');
+      } else {
+        clearError(demoAvatarInput, avatarError);
+      }
+    });
+
+    // Close login modal button functionality
+    closeLoginModalButton.addEventListener("click", function() {
+      // If user closes modal without logging in, they are effectively logged out
+      localStorage.removeItem(DEMO_USER_KEY);
+      updateAppUIForLogout();
+    });
+
+    // Close modal if clicking outside (optional, but good UX)
+    loginModalOverlay.addEventListener('click', function(event) {
+      if (event.target === loginModalOverlay) { // Only close if click is directly on the overlay
+        localStorage.removeItem(DEMO_USER_KEY);
+        updateAppUIForLogout();
+      }
+    });
+
+    // Escape key to close modal
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape' && loginModalOverlay.classList.contains('active')) {
+        localStorage.removeItem(DEMO_USER_KEY);
+        updateAppUIForLogout();
+      }
+    });
+
+    // Eulogy upload form submission handler
+    eulogyUploadForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        if (!currentUser) {
+            alert('برای آپلود مداحی، ابتدا باید وارد شوید.');
+            showLoginModal(event); // Re-open login modal if not logged in
+            return;
+        }
+
+        if (validateEulogyUploadForm()) {
+            const eulogyName = eulogyNameInput.value.trim();
+            const audioFile = eulogyAudioFileInput.files[0];
+            const description = eulogyDescriptionTextarea.value.trim();
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const audioUrl = e.target.result; // Base64 encoded audio or data URL
+
+                const newPost = {
+                    id: `eulogy-${Date.now()}`,
+                    authorName: currentUser.name,
+                    authorUid: currentUser.uid,
+                    eulogyName: eulogyName,
+                    description: description,
+                    audioUrl: audioUrl,
+                    timestamp: new Date().toISOString()
+                };
+
+                const posts = loadEulogyPosts();
+                posts.push(newPost);
+                saveEulogyPosts(posts);
+                renderEulogyPosts();
+
+                alert('مداحی با موفقیت آپلود شد!');
+                eulogyUploadForm.reset(); // Clear the form
+                // Clear all error states
+                clearError(eulogyNameInput, eulogyNameError);
+                clearError(eulogyAudioFileInput, eulogyAudioError);
+                eulogyNameInput.classList.remove('valid'); // Also remove valid state
+                eulogyAudioFileInput.classList.remove('valid');
+            };
+            reader.readAsDataURL(audioFile); // Read file as Data URL
+        } else {
+            console.warn("Eulogy upload form validation failed.");
+        }
+    });
+
+    // Eulogy upload input event listeners for real-time validation feedback
+    eulogyNameInput.addEventListener('input', () => {
+        if (eulogyNameInput.value.trim().length < 3) {
+            displayError(eulogyNameInput, eulogyNameError, 'نام مداحی حداقل باید ۳ کاراکتر باشد.');
+        } else {
+            clearError(eulogyNameInput, eulogyNameError);
+            eulogyNameInput.classList.add('valid');
+        }
+    });
+
+    eulogyAudioFileInput.addEventListener('change', () => {
+        if (!eulogyAudioFileInput.files.length) {
+            displayError(eulogyAudioFileInput, eulogyAudioError, 'لطفاً یک فایل صوتی انتخاب کنید.');
+        } else {
+            clearError(eulogyAudioFileInput, eulogyAudioError);
+            eulogyAudioFileInput.classList.add('valid');
+        }
+    });
+
+    // Navigation active link styling
+    navLinks.forEach(link => {
+        link.addEventListener('click', function() {
+            navLinks.forEach(nav => nav.classList.remove('active'));
+            this.classList.add('active');
+        });
+    });
+
+
+    // -------------------------------------------------------------------------- //
+    //                           Initial Setup on Load                            //
+    // -------------------------------------------------------------------------- //
+    document.addEventListener("DOMContentLoaded", function() {
+      const savedUser = loadDemoUser();
+      if (savedUser) {
+        updateAppUIForLogin();
+      } else {
+        updateAppUIForLogout();
+        demoNameInput.focus(); // Focus on the first input field
+      }
+    });
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+  </script>
+</body>
+</html>
